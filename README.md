@@ -2,6 +2,10 @@
 
 MATLAB simulation of a decentralized, line-of-sight (LOS) collision avoidance planner. It was developed for the Quanser QBot platform. The ego robot (Bot 3) navigates from a start point to a goal while avoiding two independent, randomly wandering robots, with no communication, no map and no iterative optimizer.
 
+# Note on the rest of the project
+
+Most of the project work, including the Simulink models and the other scripts, is on a lab PC. Personal laptops could not run the Quanser QUARC blocks and communication protocol, which require a license. This repository contains only the standalone MATLAB simulation.
+
 ## How it works
 
 Each 0.1 s step (10 Hz), Bot 3:
@@ -30,7 +34,3 @@ Each 0.1 s step (10 Hz), Bot 3:
 ## Run
 
 Open the script in MATLAB and run it. No toolboxes beyond base MATLAB are needed. The animation shows the robots, the sensor field of view and the detected-obstacle rays. The run ends when Bot 3 is within 0.25 m of the goal or after 120 s. Obstacle motion is random, so each run differs.
-
-## Note on the rest of the project
-
-Most of the project work, including the Simulink models and the other scripts, is on a lab PC. Personal laptops could not run the Quanser QUARC blocks and communication protocol, which require a license. This repository contains only the standalone MATLAB simulation.
